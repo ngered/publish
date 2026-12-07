@@ -1,8 +1,8 @@
 {
-  "signature": "NCMrxW347Ep3gWanooEeWZHtL0Pj5HL8jyGk1cfvYGOO3BAkqEbrPZ1pfBJdcQiMB9WWICgRR/zljypwt9zU0g==",
+  "signature": "zHbzNoQ3l9N1160f1j6M3dIfKRYFj4lMJPU0XbCDCuS4xocRiDptLPOyyiTG9CwoHyeEbz1/BSqIXZEhtQrY7w==",
   "donnees": {
   "format": 2,
-  "publie": "2026-12-04T14:23:00.915937+01:00",
+  "publie": "2026-12-07T14:00:00.724855+01:00",
   "projets": [
     {
       "id": "ngestore",

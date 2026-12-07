@@ -1,7 +1,7 @@
 {
-  "signature": "vb45y36AybHUhRZaTGs53th22+g/zkuW90HSlTuBDHyeFrtbbjZpja+Rvq8mwI/TyIsCewRK1gIquglYvcpsWA==",
+  "signature": "Sg1jPtdnM0fASQ5/V8cj852iIsGcjmlG2n+Ro6RpvOiwz6mdaPiRU3b3ian/z8t+2jqPmdYL3p9utjipdipbRg==",
   "donnees": {
-  "publie": "2026-12-04T14:23:00.915937+01:00",
+  "publie": "2026-12-07T14:00:00.724855+01:00",
   "comptes": [
     {
       "id": "pS7mKGq6yf0hYin/2MnSnDky",
@@ -4454,7 +4454,9 @@
           "nom": "pDm9pBFcVLahWuOtHADcCUHF3VMNOmD0hhnSjxFqESeqxTkMSg==",
           "fin": "2027-12-04",
           "postes": 1,
-          "postesActives": [],
+          "postesActives": [
+            "3A7R-BNDG-MXPF-PGPY"
+          ],
           "projets": [
             {
               "ref": "f275c65f14eb4ef185ded7596095e15e",
