@@ -1,7 +1,7 @@
 {
-  "signature": "Sg1jPtdnM0fASQ5/V8cj852iIsGcjmlG2n+Ro6RpvOiwz6mdaPiRU3b3ian/z8t+2jqPmdYL3p9utjipdipbRg==",
+  "signature": "Ev0fd0WB2Izwrj2+gJl58W9JS9YxEOgLfry3P0FJyBPiBKAnQz3jRg/fagi3JB8EjKpgdiMqBIDvYX7WqAbf+A==",
   "donnees": {
-  "publie": "2026-12-07T14:00:00.724855+01:00",
+  "publie": "2026-12-08T13:35:22.3075532+01:00",
   "comptes": [
     {
       "id": "pS7mKGq6yf0hYin/2MnSnDky",
@@ -4424,6 +4424,7 @@
       "verification": "YRD4LgGMSzw/yww6oeH2+di5o/kVhE3RPFJbL11At5U=",
       "cle": "mBZGsseR/gEPHyoyRHUVYWD1RC2ypijuF1Wvbu7S7zjsjaP1/gkL6rwgZ4M7OFcz67ALoRyWlpN4hGar",
       "canaux": "PAf/KO3/GEv7U2rbsTJkbRTRwLH4fWY2TsIB+7YK/Sk+/gaF2Fdw9LJ9qZ2IQcIqvLbZw5RViwGIOPby+jF2LfN057X+0nU3j8tbAYaazgmNv+jaX9LPEggs6j12orZvo/Feq2WKY1bvcwIEg0OIJaA5F6ScJErQrYIgT74PQXK7zzJSoveUnbVPoBID4LegbgzE2GdiOP23uaeHCsHT3T5uMkuhdU2IUH5AVd7rUKjwsR1ZLufTZFL8kEEBfOTcpGVsGB9oo3MEbPyalL0rXyLBMfeZRivGY0AxkW7u8VZ4mn3KN6TrbEXmcdxJwbIIKtnWrqJYIy405/QgHNw4LoufIsDy81s72fJJKmJ8Mcxbom7iZJGotaA3o1GjHq/cyPZMv5J2E42JqdksCmiY9Rx6yr20tnT9Bk1SOpb0zRb4l1gx+NFwimZ+tKhURcDSiDI/AnDXZyvNnucRCQBzRVwGmRKTdswy+roD93x8WAyKj6hCseZxt8TkEPYo2qAZyFT1Xpb06d1qQfd3cYDMJGUBmrvTxJzf05+Q75scFU0OkkaHqcyF78DnjY4GzQvIEY+jxJFpJ1oYGeXbkJH8dmIgt46szJhf7lMIj4dK6veteUvnrQqYDH4s1VKFS7bHQKkbTA==",
+      "groupes": "r3GPqJgVQ0tAMxDGHi8dNxtf1Ai5f2Cwub+iMC74SPEBOXbPmJBt",
       "abonnements": [
         {
           "nom": "B4pVBODhwpn4Zw8QGZs/KZKExGwLy015XvM1FSk7xTnRUKA=",
